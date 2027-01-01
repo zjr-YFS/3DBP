@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/stage_bridge.gd" id="1_stage"]
+
+[node name="Stage" type="Node3D"]
+script = ExtResource("1_stage")
+scene_profile = "cottage"
+glb_path = "res://assets/medieval_cottage.glb"
+cameras_json = "res://assets/medieval_cameras.json"
+default_camera = "封面摄像机"

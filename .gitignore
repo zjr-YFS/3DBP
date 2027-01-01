@@ -1,0 +1,27 @@
+# Godot 缓存与导出产物
+godot/.godot/
+*.pck
+stage_out/
+
+# .NET 构建产物
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# 大体积模型/场景源文件（版权原因不入库，见 NOTICE.md 与 README「获取完整素材」）
+*.glb
+*.blend
+*.blend1
+*.fbm
+
+# 日志 / 本地临时文件
+*.log
+_deploy/
+_inspect/
+*_shot*.png
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
