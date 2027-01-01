@@ -1,0 +1,29 @@
+{
+ "source": "C:\\Users\\win\\Downloads\\中世纪小房子_by_猫猫实验室_3f6b0b27176178266d1b1f59216af110 (1)\\草地中世纪小房子.blend",
+ "blender_version": "5.3.1",
+ "meshes": 136,
+ "triangles_estimate": 1477383,
+ "bounds_min": [
+  -89.798,
+  -21.303,
+  -126.047
+ ],
+ "bounds_max": [
+  129.833,
+  34.099,
+  78.374
+ ],
+ "world_background": [
+  0.05,
+  0.08,
+  0.14,
+  1.0
+ ],
+ "world_strength": 1.0,
+ "view_transform": "Standard",
+ "view_look": "None",
+ "view_exposure": 0.0,
+ "images": 75,
+ "materials": 71,
+ "exported_at": "2026-12-28 00:24:19"
+}

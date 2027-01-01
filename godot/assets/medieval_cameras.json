@@ -1,0 +1,211 @@
+{
+ "cameras": [
+  {
+   "name": "CAM_Overview",
+   "position": [
+    0.0,
+    6.5,
+    15.0
+   ],
+   "forward": [
+    0.0,
+    -0.233373,
+    -0.972387
+   ],
+   "up": [
+    0.0,
+    0.972387,
+    -0.233373
+   ],
+   "lens_mm": 0,
+   "fov_y_deg": 42.0,
+   "fov_x_deg": 0,
+   "is_final": false,
+   "collections": [
+    "3dbp"
+   ]
+  },
+  {
+   "name": "CAM_OverviewLeft",
+   "position": [
+    -11.0,
+    5.5,
+    11.0
+   ],
+   "forward": [
+    0.691714,
+    -0.207514,
+    -0.691714
+   ],
+   "up": [
+    0.146735,
+    0.978232,
+    -0.146735
+   ],
+   "lens_mm": 0,
+   "fov_y_deg": 44.0,
+   "fov_x_deg": 0,
+   "is_final": false,
+   "collections": [
+    "3dbp"
+   ]
+  },
+  {
+   "name": "CAM_OverviewRight",
+   "position": [
+    12.0,
+    6.0,
+    10.0
+   ],
+   "forward": [
+    -0.746451,
+    -0.236376,
+    -0.622043
+   ],
+   "up": [
+    -0.181589,
+    0.971662,
+    -0.151324
+   ],
+   "lens_mm": 0,
+   "fov_y_deg": 44.0,
+   "fov_x_deg": 0,
+   "is_final": false,
+   "collections": [
+    "3dbp"
+   ]
+  },
+  {
+   "name": "CAM_Back",
+   "position": [
+    8.0,
+    7.5,
+    -15.5
+   ],
+   "forward": [
+    -0.440212,
+    -0.280635,
+    0.852911
+   ],
+   "up": [
+    -0.128711,
+    0.959814,
+    0.249378
+   ],
+   "lens_mm": 0,
+   "fov_y_deg": 44.0,
+   "fov_x_deg": 0,
+   "is_final": false,
+   "collections": [
+    "3dbp"
+   ]
+  },
+  {
+   "name": "CAM_Roof",
+   "position": [
+    -7.5,
+    8.0,
+    8.0
+   ],
+   "forward": [
+    0.642529,
+    -0.342682,
+    -0.685365
+   ],
+   "up": [
+    0.234375,
+    0.939451,
+    -0.25
+   ],
+   "lens_mm": 0,
+   "fov_y_deg": 46.0,
+   "fov_x_deg": 0,
+   "is_final": false,
+   "collections": [
+    "3dbp"
+   ]
+  },
+  {
+   "name": "封面摄像机",
+   "position": [
+    2.02675,
+    1.25803,
+    2.03159
+   ],
+   "forward": [
+    -0.221605,
+    0.142516,
+    -0.964666
+   ],
+   "up": [
+    0.031905,
+    0.989793,
+    0.138898
+   ],
+   "lens_mm": 24.0,
+   "fov_x_deg": 73.7398,
+   "fov_y_deg": 53.1301,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "is_final": true,
+   "collections": [
+    "摄像机"
+   ]
+  },
+  {
+   "name": "人物摄像机",
+   "position": [
+    0.6814,
+    0.81064,
+    4.89834
+   ],
+   "forward": [
+    -0.116649,
+    0.033098,
+    -0.992622
+   ],
+   "up": [
+    0.003863,
+    0.999452,
+    0.032872
+   ],
+   "lens_mm": 50.0,
+   "fov_x_deg": 39.5978,
+   "fov_y_deg": 26.9915,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "is_final": false,
+   "collections": [
+    "Collection",
+    "摄像机"
+   ]
+  },
+  {
+   "name": "移动人物摄像机",
+   "position": [
+    3.55374,
+    0.17659,
+    6.54049
+   ],
+   "forward": [
+    -0.332421,
+    0.079915,
+    -0.939739
+   ],
+   "up": [
+    0.026651,
+    0.996802,
+    0.07534
+   ],
+   "lens_mm": 58.9819,
+   "fov_x_deg": 33.9421,
+   "fov_y_deg": 23.0,
+   "clip_start": 0.1,
+   "clip_end": 120.0,
+   "is_final": false,
+   "collections": [
+    "摄像机"
+   ]
+  }
+ ]
+}
